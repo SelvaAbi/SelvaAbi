@@ -15,8 +15,8 @@
 | 🏦 At Work | 📱 Building |
 |---|---|
 | Senior QA Automation Engineer / SDET at **BNP Paribas** since 2022 | Creator & Product Owner of **CashBook** |
-| Leading and mentoring a team of **8 QA engineers** | A simple, reliable, tension-free cashbook app |
-| **5 years** in Banking & Financial Services — UAT, SIT and regression | For **web, desktop, Android and iOS** |
+| Leading and mentoring a team of **8 QA engineers** | A simple, reliable, tension-free cashbook — **build complete, now in testing** |
+| **5 years** in Banking & Financial Services — UAT, SIT and regression | **App V7.2** (Android & iOS) · **Website v1.0** · **Desktop** app |
 | AI-assisted test automation that cuts maintenance effort | Originally built for myself, now growing into a product |
 
 ## Tech Stack
@@ -41,8 +41,17 @@
 
 | Project | What it is |
 |---|---|
-| 📱 **CashBook** | Income/expense tracking, smart import, budgets, bill scan, encrypted Drive backup and reports across web, desktop, Android and iOS |
+| 📱 **CashBook** | Income/expense tracking, smart import, budgets, bill scan, Drive backup, PIN + two-step security and reports — App **V7.2** for Android/iOS, Website **v1.0** (`CashBook.html`, double-click to open) and a Desktop `CashBook.exe`, all with the same design |
 | 🧪 **QA Automation** | Selenium + Java frameworks with TestNG, Maven and POM, migrating to Playwright with TypeScript; AI-assisted utilities for faster, lower-maintenance automation |
+
+## CashBook — Latest
+
+Build complete across platforms, now in my testing phase:
+
+- **App V7.2** — Android package + APK and iOS (Xcode) package
+- **Website v1.0** — double-click `CashBook.html`, opens in the browser, no server needed
+- **Desktop** — `CashBook.exe`, same design and alignment as the website
+- Code organised in the CashBook repo (`test` branch: `Android` / `Web` / `Desktop`), packages backed up in Drive, with a full master BRD covering business, functional and technical details
 
 ## What I Do
 
