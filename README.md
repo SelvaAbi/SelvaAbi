@@ -14,7 +14,7 @@
 
 | 🏦 At Work | 📱 Building |
 |---|---|
-| Senior QA Automation Engineer / SDET at **BNP Paribas** since 2022 | Creator & Product Owner of **CashBook** |
+| Senior QA Automation Engineer / SDET at **BNP Paribas** since 2022 | Founder & Product Owner of **CashBook** |
 | Leading and mentoring a team of **8 QA engineers** | A simple, reliable, tension-free cashbook — **build complete, now in testing** |
 | **5 years** in Banking & Financial Services — UAT, SIT and regression | **App V7.2** (Android & iOS) · **Website v1.0** · **Desktop** app |
 | AI-assisted test automation that cuts maintenance effort | Originally built for myself, now growing into a product |
@@ -45,6 +45,8 @@
 | 🧪 **QA Automation** | Selenium + Java frameworks with TestNG, Maven and POM, migrating to Playwright with TypeScript; AI-assisted utilities for faster, lower-maintenance automation |
 
 ## CashBook — Latest
+
+<div align="center"><img src="cashbook-media.png" alt="CashBook — Expense Tracker" width="100%"/></div>
 
 Build complete across platforms, now in my testing phase:
 
